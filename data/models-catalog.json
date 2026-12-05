@@ -1,5 +1,134 @@
 [
   {
+    "id": "gpt-6-astra",
+    "name": "GPT-6 Astra",
+    "provider": "OpenAI",
+    "docsUrl": "https://developers.openai.com/api/docs/models/gpt-6-astra",
+    "description": "Reasoning model for complex coding, research, and professional work.",
+    "capabilities": ["text", "vision", "streaming"],
+    "endpoints": ["chat"],
+    "pricing": {
+      "input": "$10.00 / 1M tokens",
+      "output": "$50.00 / 1M tokens",
+      "cache": "$1.00 / 1M tokens",
+      "cacheWrite": "$12.50 / 1M tokens",
+      "longContextThreshold": 272000,
+      "longContextInput": "$20.00 / 1M tokens",
+      "longContextOutput": "$75.00 / 1M tokens",
+      "longContextCache": "$2.00 / 1M tokens"
+    },
+    "version": "2026-09-03",
+    "contextWindow": "1.05M tokens",
+    "availability": "Available",
+    "maxTokens": "128K",
+    "tags": ["Pay-Go"]
+  },
+  {
+    "id": "gpt-6.1-sol",
+    "name": "GPT-6.1 Sol",
+    "provider": "OpenAI",
+    "docsUrl": "https://developers.openai.com/api/docs/models/gpt-6.1-sol",
+    "description": "Reasoning model for complex coding and knowledge work at a lower cost than GPT-6 Astra.",
+    "capabilities": ["text", "vision", "streaming"],
+    "endpoints": ["chat"],
+    "pricing": {
+      "input": "$2.00 / 1M tokens",
+      "output": "$10.00 / 1M tokens",
+      "cache": "$0.10 / 1M tokens",
+      "cacheWrite": "$2.50 / 1M tokens",
+      "longContextThreshold": 272000,
+      "longContextInput": "$4.00 / 1M tokens",
+      "longContextOutput": "$15.00 / 1M tokens",
+      "longContextCache": "$0.20 / 1M tokens"
+    },
+    "version": "2026-09-29",
+    "contextWindow": "1.05M tokens",
+    "availability": "Available",
+    "maxTokens": "128K",
+    "tags": ["Pay-Go"]
+  },
+  {
+    "id": "gpt-6-luna",
+    "name": "GPT-6 Luna",
+    "provider": "OpenAI",
+    "docsUrl": "https://developers.openai.com/api/docs/models/gpt-6-luna",
+    "description": "Cost-efficient reasoning model for focused, high-volume tasks.",
+    "capabilities": ["text", "vision", "function-calling", "streaming"],
+    "endpoints": ["chat"],
+    "pricing": {
+      "input": "$0.10 / 1M tokens",
+      "output": "$0.50 / 1M tokens",
+      "cache": "$0.01 / 1M tokens",
+      "cacheWrite": "$0.125 / 1M tokens",
+      "longContextThreshold": 272000,
+      "longContextInput": "$0.20 / 1M tokens",
+      "longContextOutput": "$0.75 / 1M tokens",
+      "longContextCache": "$0.02 / 1M tokens"
+    },
+    "version": "2026-09-22",
+    "contextWindow": "1.05M tokens",
+    "availability": "Available",
+    "maxTokens": "128K",
+    "tags": ["Pay-Go"]
+  },
+  {
+    "id": "text-embedding-3-small",
+    "name": "Text Embedding 3 Small",
+    "provider": "OpenAI",
+    "docsUrl": "https://developers.openai.com/api/docs/models/text-embedding-3-small",
+    "description": "Low-cost text embeddings for semantic search, clustering, and classification.",
+    "capabilities": ["text"],
+    "endpoints": ["embedding"],
+    "pricing": { "input": "$0.02 / 1M tokens", "output": "—" },
+    "version": "2024-01-25",
+    "contextWindow": "8,192 tokens",
+    "availability": "Available",
+    "maxTokens": "1,536 default",
+    "specDisplay": {
+      "primaryLabel": "Max Input",
+      "secondaryLabel": "Dimensions"
+    },
+    "tags": ["Pay-Go"]
+  },
+  {
+    "id": "text-embedding-3-large",
+    "name": "Text Embedding 3 Large",
+    "provider": "OpenAI",
+    "docsUrl": "https://developers.openai.com/api/docs/models/text-embedding-3-large",
+    "description": "Multilingual text embeddings for semantic search, retrieval, and classification.",
+    "capabilities": ["text"],
+    "endpoints": ["embedding"],
+    "pricing": { "input": "$0.13 / 1M tokens", "output": "—" },
+    "version": "2024-01-25",
+    "contextWindow": "8,192 tokens",
+    "availability": "Available",
+    "maxTokens": "3,072 default",
+    "specDisplay": {
+      "primaryLabel": "Max Input",
+      "secondaryLabel": "Dimensions"
+    },
+    "tags": ["Pay-Go"]
+  },
+  {
+    "id": "text-embedding-ada-002",
+    "name": "Text Embedding Ada 002",
+    "provider": "OpenAI",
+    "docsUrl": "https://developers.openai.com/api/docs/models/text-embedding-ada-002",
+    "description": "Earlier text embedding model for search and similarity.",
+    "capabilities": ["text"],
+    "endpoints": ["embedding"],
+    "pricing": { "input": "$0.10 / 1M tokens", "output": "—" },
+    "version": "2022-12-15",
+    "contextWindow": "8,192 tokens",
+    "availability": "Available",
+    "maxTokens": "1,536",
+    "specDisplay": {
+      "primaryLabel": "Max Input",
+      "secondaryLabel": "Dimensions"
+    },
+    "tags": ["Pay-Go"]
+  },
+  {
     "id": "gpt-5.5",
     "name": "GPT-5.5",
     "provider": "OpenAI",
@@ -600,6 +729,106 @@
     "tags": ["Pay-Go", "Reserved"]
   },
   {
+    "id": "gemini-3.1-flash-lite",
+    "name": "Gemini 3.1 Flash-Lite",
+    "provider": "Google",
+    "docsUrl": "https://ai.google.dev/gemini-api/docs/models/gemini-3.1-flash-lite",
+    "description": "Low-latency multimodal model for extraction, translation, and high-volume tasks.",
+    "capabilities": [
+      "text",
+      "vision",
+      "audio",
+      "function-calling",
+      "streaming"
+    ],
+    "endpoints": ["chat"],
+    "pricing": {
+      "input": "$0.25 / 1M tokens",
+      "output": "$1.50 / 1M tokens",
+      "cache": "$0.025 / 1M tokens"
+    },
+    "version": "2026-05-07",
+    "contextWindow": "1,048,576 tokens",
+    "availability": "Available",
+    "maxTokens": "65,536",
+    "tags": ["Pay-Go"]
+  },
+  {
+    "id": "gemini-3.5-flash-lite",
+    "name": "Gemini 3.5 Flash-Lite",
+    "provider": "Google",
+    "docsUrl": "https://ai.google.dev/gemini-api/docs/models/gemini-3.5-flash-lite",
+    "description": "Multimodal model for high-throughput document parsing and data extraction.",
+    "capabilities": [
+      "text",
+      "vision",
+      "audio",
+      "function-calling",
+      "streaming"
+    ],
+    "endpoints": ["chat"],
+    "pricing": {
+      "input": "$0.30 / 1M tokens",
+      "output": "$2.50 / 1M tokens",
+      "cache": "$0.03 / 1M tokens"
+    },
+    "version": "2026-07-21",
+    "contextWindow": "1,048,576 tokens",
+    "availability": "Available",
+    "maxTokens": "65,536",
+    "tags": ["Pay-Go"]
+  },
+  {
+    "id": "gemini-3.8-flash",
+    "name": "Gemini 3.8 Flash",
+    "provider": "Google",
+    "docsUrl": "https://aistudio.google.com/docs/models/gemini-3.8-flash",
+    "description": "Multimodal model for complex coding, analysis, and agent workflows.",
+    "capabilities": [
+      "text",
+      "vision",
+      "audio",
+      "function-calling",
+      "streaming"
+    ],
+    "endpoints": ["chat"],
+    "pricing": {
+      "input": "$1.50 / 1M tokens",
+      "output": "$7.50 / 1M tokens",
+      "cache": "$0.15 / 1M tokens"
+    },
+    "version": "2026-09-02",
+    "contextWindow": "1,048,576 tokens",
+    "availability": "Available",
+    "maxTokens": "65,536",
+    "tags": ["Pay-Go"]
+  },
+  {
+    "id": "gemini-4-neon",
+    "name": "Gemini 4 Neon",
+    "provider": "Google",
+    "docsUrl": "https://ai.google.dev/gemini-api/docs/models/gemini-4-neon",
+    "description": "Multimodal reasoning model for software engineering, analysis, and long documents.",
+    "capabilities": [
+      "text",
+      "vision",
+      "audio",
+      "function-calling",
+      "streaming"
+    ],
+    "endpoints": ["chat"],
+    "pricing": {
+      "input": "$3.00 / 1M tokens",
+      "output": "$15.00 / 1M tokens",
+      "cache": "$0.15 / 1M tokens"
+    },
+    "version": "2026-11-18",
+    "contextWindow": "1,048,576 tokens",
+    "availability": "Available",
+    "maxTokens": "65,536",
+    "tags": ["Pay-Go"]
+  },
+  {
     "id": "gemini-3.5-flash",
     "name": "Gemini 3.5 Flash",
     "provider": "Google",
@@ -915,6 +1144,44 @@
     "tags": ["Pay-Go"]
   },
   {
+    "id": "glm-5.3",
+    "name": "GLM-5.3",
+    "provider": "Zhipu",
+    "docsUrl": "https://docs.z.ai/guides/llm/glm-5.3",
+    "description": "Text reasoning model for software engineering and long-running tasks.",
+    "capabilities": ["text", "function-calling", "streaming"],
+    "endpoints": ["chat"],
+    "pricing": {
+      "input": "$1.40 / 1M tokens",
+      "output": "$4.40 / 1M tokens",
+      "cache": "$0.26 / 1M tokens"
+    },
+    "version": "2026-08-18",
+    "contextWindow": "1M tokens",
+    "availability": "Available",
+    "maxTokens": "128K",
+    "tags": ["Pay-Go"]
+  },
+  {
+    "id": "glm-5.3-flash",
+    "name": "GLM-5.3 Flash",
+    "provider": "Zhipu",
+    "docsUrl": "https://docs.z.ai/guides/vlm/glm-5.3-flash",
+    "description": "Low-cost multimodal model for coding and visual document analysis.",
+    "capabilities": ["text", "vision", "function-calling", "streaming"],
+    "endpoints": ["chat"],
+    "pricing": {
+      "input": "$0.15 / 1M tokens",
+      "output": "$0.50 / 1M tokens",
+      "cache": "$0.03 / 1M tokens"
+    },
+    "version": "2026-08-26",
+    "contextWindow": "1M tokens",
+    "availability": "Available",
+    "maxTokens": "128K",
+    "tags": ["Pay-Go"]
+  },
+  {
     "id": "glm-5.2",
     "name": "GLM-5.2",
     "provider": "Zhipu",
@@ -1179,6 +1446,110 @@
     "tags": ["Pay-Go"]
   },
   {
+    "id": "claude-fable-5.1",
+    "name": "Claude Fable 5.1",
+    "provider": "Anthropic",
+    "docsUrl": "https://platform.claude.com/docs/en/models/fable-5-1/overview",
+    "description": "Reasoning model for complex coding, research, and long-running tasks.",
+    "capabilities": ["text", "vision", "function-calling", "streaming"],
+    "endpoints": ["chat"],
+    "pricing": {
+      "input": "$10.00 / 1M tokens",
+      "output": "$50.00 / 1M tokens",
+      "cache": "$0.25 / 1M tokens",
+      "cacheWrite": "$12.50 / 1M tokens"
+    },
+    "version": "2026-09-01",
+    "contextWindow": "1M tokens",
+    "availability": "Available",
+    "maxTokens": "128K",
+    "tags": ["Pay-Go"]
+  },
+  {
+    "id": "claude-fable-5.2",
+    "name": "Claude Fable 5.2",
+    "provider": "Anthropic",
+    "docsUrl": "https://platform.claude.com/docs/en/models/fable-5-2/overview",
+    "description": "Reasoning model for demanding analysis and long-running agent workflows.",
+    "capabilities": ["text", "vision", "function-calling", "streaming"],
+    "endpoints": ["chat"],
+    "pricing": {
+      "input": "$8.00 / 1M tokens",
+      "output": "$40.00 / 1M tokens",
+      "cache": "$0.20 / 1M tokens",
+      "cacheWrite": "$10.00 / 1M tokens"
+    },
+    "version": "2026-11-09",
+    "contextWindow": "1M tokens",
+    "availability": "Available",
+    "maxTokens": "128K",
+    "tags": ["Pay-Go"]
+  },
+  {
+    "id": "claude-opus-5.5",
+    "name": "Claude Opus 5.5",
+    "provider": "Anthropic",
+    "docsUrl": "https://platform.claude.com/docs/en/models/opus-5-5/overview",
+    "description": "Model for long-running coding agents, large refactors, and knowledge work.",
+    "capabilities": ["text", "vision", "function-calling", "streaming"],
+    "endpoints": ["chat"],
+    "pricing": {
+      "input": "$4.00 / 1M tokens",
+      "output": "$20.00 / 1M tokens",
+      "cache": "$0.20 / 1M tokens",
+      "cacheWrite": "$5.00 / 1M tokens"
+    },
+    "version": "2026-09-22",
+    "contextWindow": "1M tokens",
+    "availability": "Available",
+    "maxTokens": "128K",
+    "tags": ["Pay-Go"]
+  },
+  {
+    "id": "claude-sonnet-5.5",
+    "name": "Claude Sonnet 5.5",
+    "provider": "Anthropic",
+    "docsUrl": "https://platform.claude.com/docs/en/models/sonnet-5-5/overview",
+    "description": "Model for everyday coding, analysis, and visual understanding.",
+    "capabilities": ["text", "vision", "function-calling", "streaming"],
+    "endpoints": ["chat"],
+    "pricing": {
+      "input": "$2.00 / 1M tokens",
+      "output": "$10.00 / 1M tokens",
+      "cache": "$0.10 / 1M tokens",
+      "cacheWrite": "$2.50 / 1M tokens"
+    },
+    "version": "2026-09-28",
+    "contextWindow": "1M tokens",
+    "availability": "Available",
+    "maxTokens": "128K",
+    "tags": ["Pay-Go"]
+  },
+  {
+    "id": "claude-haiku-5.5",
+    "name": "Claude Haiku 5.5",
+    "provider": "Anthropic",
+    "docsUrl": "https://platform.claude.com/docs/en/models/haiku-5-5/overview",
+    "description": "Low-latency model for classification, routing, and data extraction.",
+    "capabilities": ["text", "vision", "function-calling", "streaming"],
+    "endpoints": ["chat"],
+    "pricing": {
+      "input": "$0.10 / 1M tokens",
+      "output": "$0.50 / 1M tokens",
+      "cache": "$0.01 / 1M tokens",
+      "cacheWrite": "$0.125 / 1M tokens",
+      "longContextThreshold": 100000,
+      "longContextInput": "$0.50 / 1M tokens",
+      "longContextOutput": "$2.50 / 1M tokens",
+      "longContextCache": "$0.05 / 1M tokens"
+    },
+    "version": "2026-10-07",
+    "contextWindow": "1M tokens",
+    "availability": "Available",
+    "maxTokens": "128K",
+    "tags": ["Pay-Go"]
+  },
+  {
     "id": "claude-fable-5",
     "name": "Claude Fable 5",
     "provider": "Anthropic",
@@ -1322,6 +1693,45 @@
     "contextWindow": "500K tokens",
     "availability": "Available",
     "maxTokens": "128K",
+    "tags": ["Pay-Go"]
+  },
+  {
+    "id": "grok-4.7",
+    "name": "Grok 4.7",
+    "provider": "xAI",
+    "docsUrl": "https://docs.grok.com/developers/models/grok-4.7",
+    "description": "Reasoning model for coding and knowledge work with text and image input.",
+    "capabilities": ["text", "vision", "function-calling", "streaming"],
+    "endpoints": ["chat"],
+    "pricing": {
+      "input": "$2.00 / 1M tokens",
+      "output": "$6.00 / 1M tokens",
+      "cache": "$0.50 / 1M tokens",
+      "longContextThreshold": 200000,
+      "longContextInput": "$4.00 / 1M tokens",
+      "longContextOutput": "$12.00 / 1M tokens",
+      "longContextCache": "$1.00 / 1M tokens"
+    },
+    "version": "2026-09-21",
+    "contextWindow": "500K tokens",
+    "availability": "Available",
+    "maxTokens": "No fixed limit",
+    "tags": ["Pay-Go"]
+  },
+  {
+    "id": "grok-tts",
+    "name": "Grok Text to Speech",
+    "provider": "xAI",
+    "docsUrl": "https://docs.grok.com/developers/models/grok-tts",
+    "description": "Converts text into multilingual speech with selectable voices.",
+    "capabilities": ["text", "audio", "streaming"],
+    "endpoints": ["text-to-speech"],
+    "pricing": { "input": "$15.00 / 1M characters", "output": "—" },
+    "version": "2026-04-17",
+    "contextWindow": "Text",
+    "availability": "Available",
+    "maxTokens": "Audio",
+    "specDisplay": { "primaryLabel": "Input", "secondaryLabel": "Output" },
     "tags": ["Pay-Go"]
   },
   {
@@ -1894,6 +2304,26 @@
     "tags": ["Pay-Go"]
   },
   {
+    "id": "kimi-k3",
+    "name": "Kimi K3",
+    "provider": "Moonshot",
+    "docsUrl": "https://platform.kimi.ai/docs/guide/kimi-k3-quickstart",
+    "description": "Multimodal reasoning model for long coding and analysis tasks.",
+    "capabilities": ["text", "vision", "function-calling", "streaming"],
+    "endpoints": ["chat"],
+    "pricing": {
+      "input": "$3.00 / 1M tokens",
+      "output": "$15.00 / 1M tokens",
+      "cache": "$0.30 / 1M tokens",
+      "cacheWrite": "$3.00 / 1M tokens"
+    },
+    "version": "2026-07-16",
+    "contextWindow": "1,048,576 tokens",
+    "availability": "Available",
+    "maxTokens": "See model docs",
+    "tags": ["Pay-Go"]
+  },
+  {
     "id": "kimi-k2.6",
     "name": "Kimi K2.6",
     "provider": "Moonshot",
@@ -2109,11 +2539,42 @@
     "tags": ["Pay-Go"]
   },
   {
+    "id": "muse-spark-1.3",
+    "name": "Muse Spark 1.3",
+    "provider": "Meta",
+    "docsUrl": "https://dev.meta.ai/docs/muse-spark",
+    "description": "Multimodal reasoning model for coding, tool use, and long-context analysis.",
+    "capabilities": [
+      "text",
+      "vision",
+      "audio",
+      "function-calling",
+      "streaming"
+    ],
+    "endpoints": ["chat"],
+    "pricing": {
+      "input": "$1.25 / 1M tokens",
+      "output": "$4.25 / 1M tokens",
+      "cache": "$0.15 / 1M tokens"
+    },
+    "version": "2026-09-02",
+    "contextWindow": "1,048,576 tokens",
+    "availability": "Available",
+    "maxTokens": "See model docs",
+    "tags": ["Pay-Go"]
+  },
+  {
     "id": "muse-spark-1.1",
     "name": "Muse Spark 1.1",
     "provider": "Meta",
     "description": "Meta's multimodal reasoning model for coding, computer use, tool orchestration, and long-running agentic workflows.",
-    "capabilities": ["text", "vision", "audio", "function-calling", "streaming"],
+    "capabilities": [
+      "text",
+      "vision",
+      "audio",
+      "function-calling",
+      "streaming"
+    ],
     "endpoints": ["chat", "completion"],
     "pricing": {
       "input": "$1.25 / 1M tokens",
